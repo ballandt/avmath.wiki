@@ -1,5 +1,3 @@
-# Avmath Documentation
-
 The following passages document the
 functionality of  the avmath math module.
 
