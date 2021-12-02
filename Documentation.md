@@ -10,7 +10,7 @@ examples.
 ## Contents
 
 * [Installation](#installation)
-* [Basic](Avmath-root)
+* [Root](Avmath-root)
   * [Constants](Avmath-root#constants)
   * [Fractions](Avmath-root#fraction)
   * [Arithmetic functions](Avmath-root#arithmetic-functions)
