@@ -10,15 +10,15 @@ examples.
 ## Contents
 
 * [Installation](#installation)
-* [Constants](Avmath-root#constants)
-* [Basic](basic.md)
-  * [Fractions](basic.md#fraction)
-  * [Arithmetic functions](basic.md#arithmetic-functions)
-* [Algebra](algebra.md#avmath-algebra-documentation)
-  * [Tuples](algebra.md#tuple)
-  * [Vectors](algebra.md#vector)
-  * [Matrices](algebra.md#matrix)
-  * [Systems of linear equations](algebra.md#sle)
+* [Basic](Avmath-root)
+  * [Constants](Avmath-root#constants)
+  * [Fractions](Avmath-root#fraction)
+  * [Arithmetic functions](Avmath-root#arithmetic-functions)
+* [Algebra](algebra.#avmath-algebra-documentation)
+  * [Tuples](algebra#tuple)
+  * [Vectors](algebra#vector)
+  * [Matrices](algebra#matrix)
+  * [Systems of linear equations](algebra#sle)
 * [Errors](#errors)
 
 ---
