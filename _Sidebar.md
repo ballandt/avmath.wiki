@@ -2,8 +2,7 @@
 
 * [Developments](developments)
 
----
-## Documentation
+### Documentation
 
 * [Overview](https://github.com/ballandt/avmath/wiki/Documentation)
 * [avmath root](https://github.com/ballandt/avmath/wiki/Avmath-root)
