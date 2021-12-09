@@ -1,4 +1,5 @@
-## [Home](https://github.com/ballandt/avmath/wiki/)
+[Home](https://github.com/ballandt/avmath/wiki/)
+[Developments](developments)
 
 ---
 ## Documentation
