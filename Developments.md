@@ -1,5 +1,3 @@
-# Developments
-
 The following developments are planned. It may not be sure whether and where they are finally done.
 
 ---
