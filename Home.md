@@ -99,8 +99,9 @@ The first drafts of avmath are dated on the 22nd of March 2021.
 
 The following developments are planned to improve avmath:
 
-* Improvements of extrema finders of analysis for smaller calculation times
-* Calculations of eigenvectors and eigenvalues
+* Improvements of extrema finders of analysis for smaller calculation times (v3.1.0)
+* Calculations of eigenvectors and eigenvalues (v3.2.0)
 * Improvment on transparency of the code
-* Exclusion of the documentation from the code
+* Exclusion of the documentation from the code (v3.1.0)
 * Consistent type hints
+* Own types for special mathematical objects as roots (v3.2.0 / v3.3.0)
