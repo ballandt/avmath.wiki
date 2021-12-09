@@ -106,4 +106,4 @@ The following developments are planned to improve avmath:
 * Consistent type hints
 * Own types for special mathematical objects as roots
 
-See [Development plans](Develoments)
+See [Development plans](Developments)
