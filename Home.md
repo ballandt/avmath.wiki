@@ -30,8 +30,7 @@ accuracy.
 
 Avmath 1 was the first GitHub version of avmath. It had the basic functionalities
 of the later avmath, but especially advanced matrix and function features were missing.
-It existed releases 1.0.0; 1.1.0 and 1.2.0; but due to an mishap, they were deleted. These
-releases can yet be found on PyPi.
+It exist releases 1.0.0; 1.1.0 and 1.2.0.
 
 Even though avmath 1 was the first version on GitHub, there existed older
 versions of avmath - or former: evmath. The last version of evmath can be
@@ -94,6 +93,7 @@ The first drafts of avmath are dated on the 22nd of March 2021.
     * roots
     * numerical first and second differentiation
     * numerical integral
+    * tangent and normal functions
 
 # Developments
 
