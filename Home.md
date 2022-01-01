@@ -1,36 +1,31 @@
 ![avmath](https://github.com/ballandt/avmath/blob/master/docs/avmath.svg)
 
 ---
-Avmath is a library project that uses python algorithms to numerically solve
-math problems. Its interface is based on mathematical habits of
-writing. It particularly concentrates on the concepts of linear algebra
-and analysis, but also generates its own functions based on Taylor-series.
+Avmath is a Python module for mathematical purposes. It contains functionalities
+for simple mathematical usage as sine or logarithm functions and submodules for
+more advanced applied math in the topics of analysis and linear algebra.
 
-The module tries always to use the most math-like
-syntax possible. Therefore, the function names
-are influenced by the mathematical manners of writing.
-Also, the methods of the mathematical objects,
-especially mathematical operations are oriented on
-the most common mathematical usage of the operation.
+The module uses a mathematical syntax. The classes and functions are named
+in a mathematical manner and the class operations enable a mathematical
+workflow. Its issue is to calculate as accurate as possible and not firstly
+the aspect of time.
 
 ---
 # Version history
 
-Avmath 3 introduced the possibility to accurately
-calculate linear algebra using fractions. The
-numerical methods of the analysis part are improved
-as possible. Yet some calculations need a large
-time and are not very accurate.
+Avmath 3 introduced the possibility to accurately calculate objects
+inlinear algebra using fractions. Many obsolete parts were deleted.
+Many bugs of version 2 were closed and new features implemented.
 
 Avmath 2 ended the former dependency to the math module. All mathematical
 problems are now solved independently. There have been changes in function
-names and parameters because of necessary syntax changes. Also, a function
-implementation was made. The Taylor-functions sometimes lack of speed and
-accuracy.
+names and parameters because of necessary syntax changes and corrections in
+names. Also, the implementation of functions was done.
+The Taylor-functions sometimes lack of speed andaccuracy. Many functions and
+methods had visible and invisible bugs.
 
 Avmath 1 was the first GitHub version of avmath. It had the basic functionalities
 of the later avmath, but especially advanced matrix and function features were missing.
-It exist releases 1.0.0; 1.1.0 and 1.2.0.
 
 Even though avmath 1 was the first version on GitHub, there existed older
 versions of avmath - or former: evmath. The last version of evmath can be
@@ -99,10 +94,8 @@ The first drafts of avmath are dated on the 22nd of March 2021.
 
 The following developments are planned to improve avmath:
 
-* Improvements of extrema finders of analysis for smaller calculation times
 * Calculations of eigenvectors and eigenvalues
 * Improvment on transparency of the code
-* Exclusion of the documentation from the code
 * Consistent type hints
 * Own types for special mathematical objects as roots
 
