@@ -21,3 +21,4 @@ Planned for 2022-08-01 or later
     * deletion of `num_dif` method
     * deletion of `second_numd_dif` method
     * deletion of `num_int` method
+    * consistent use of `step`or `steps` as parameters
