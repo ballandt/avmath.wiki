@@ -10,6 +10,8 @@ in a mathematical manner and the class operations enable a mathematical
 workflow. Its issue is to calculate as accurate as possible and not firstly
 the aspect of time.
 
+[Learn how to use avmath](Getting-started)
+
 ---
 # Version history
 
